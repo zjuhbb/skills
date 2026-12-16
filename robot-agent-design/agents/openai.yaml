@@ -1,0 +1,4 @@
+interface:
+  display_name: "机器人 Agent 架构设计"
+  short_description: "从功能清单设计工具与数据契约，验证多轮规划、业务确认和执行回执"
+  default_prompt: "用 $robot-agent-design 梳理机器人需求，设计端云分工、工具契约和带条件的多轮任务，并给出回归用例。"

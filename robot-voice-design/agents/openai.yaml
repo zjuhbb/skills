@@ -1,0 +1,4 @@
+interface:
+  display_name: "机器人语音交互设计"
+  short_description: "设计唤醒、语音打断与屏幕协同，定位误触发、吞句和端到端延迟"
+  default_prompt: "用 $robot-voice-design 设计机器人播报时允许插话的预约流程，给出状态转移、回声处理和真机验证方案。"
